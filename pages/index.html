@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa Coleção de Café</title>
+    <!-- Inclui o link para o arquivo CSS e a CDN do Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body class="bg-gray-900 text-gray-100 min-h-screen flex flex-col items-center">
+    <div class="container text-center mb-8 pt-12">
+        <h1 class="text-4xl sm:text-5xl font-bold mb-4">Nossa Coleção</h1>
+        <p class="text-gray-400 max-w-2xl mx-auto">
+            Explore uma seleção de nossos melhores cafés, cada um com um perfil e uma história únicos. De espressos fortes a cappuccinos cremosos, há uma bebida para cada paladar.
+        </p>
+    </div>
+
+    <div id="coffee-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 mx-auto p-4 w-full max-w-6xl">
+        <!-- Os cartões de café serão inseridos dinamicamente aqui pelo JavaScript -->
+    </div>
+    <div class="coffee-teste"></div>
+
+    <!-- Referencia o novo arquivo JavaScript, que é a versão compilada do TypeScript -->
+    <script src="../dist/index.js"></script>
+</body>
+</html>
